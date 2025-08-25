@@ -1,0 +1,56 @@
+{
+  "entity_type": "Industry",
+  "entity_id": "IND_XXXXXX",
+  "title": "行业名称",
+  "description": "行业概况、发展趋势、竞争格局",
+  "timestamp": "2025-08-25 00:00:00",
+  "source": "行业报告/统计局/行业协会",
+  "impact_level": 3,
+  "related_entities": ["相关政策", "龙头企业", "上下游行业"],
+  "market_impact": {
+    "direction": "正面/负面/中性",
+    "sectors": ["本行业"],
+    "confidence": 0.70,
+    "cycle_stage": "成长期/成熟期/衰退期/复苏期",
+    "investment_attractiveness": "高/中/低"
+  },
+  "industry_details": {
+    "industry_code": "行业代码 (申万/中信分类)",
+    "industry_classification": "一级行业/二级行业/三级行业",
+    "market_size": "市场规模 (亿元)",
+    "growth_rate": "行业增长率 (%)",
+    "concentration_ratio": "行业集中度",
+    "lifecycle_stage": "生命周期阶段"
+  },
+  "performance_metrics": {
+    "sector_pe": "行业平均市盈率",
+    "sector_pb": "行业平均市净率",
+    "roe_average": "行业平均ROE (%)",
+    "profit_margin_average": "行业平均利润率 (%)",
+    "revenue_growth_yoy": "行业营收同比增长 (%)",
+    "export_ratio": "出口占比 (%)"
+  },
+  "key_drivers": {
+    "policy_support": "政策支持程度",
+    "technological_advancement": "技术进步影响",
+    "demand_outlook": "需求前景",
+    "supply_dynamics": "供给端变化",
+    "regulatory_environment": "监管环境",
+    "international_factors": "国际因素影响"
+  },
+  "competitive_landscape": {
+    "market_leaders": ["行业龙头公司"],
+    "emerging_players": ["新兴企业"],
+    "competitive_intensity": "竞争激烈程度",
+    "barriers_to_entry": "进入壁垒",
+    "substitution_risk": "替代威胁程度"
+  },
+  "metadata": {
+    "keywords": ["行业关键词"],
+    "classification": "传统行业/新兴行业/周期性行业/防御性行业",
+    "data_quality": "high",
+    "verification_status": "verified",
+    "analyst_consensus": "分析师一致预期",
+    "institutional_preference": "机构偏好程度"
+  }
+}

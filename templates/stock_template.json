@@ -1,0 +1,50 @@
+{
+  "entity_type": "Stock",
+  "entity_id": "STK_XXXXXX",
+  "title": "股票名称",
+  "description": "公司基本信息、主营业务、市场地位",
+  "timestamp": "2025-08-25 00:00:00",
+  "source": "交易所公告/年报/券商研报",
+  "impact_level": 2,
+  "related_entities": ["相关新闻", "相关政策", "同行业公司"],
+  "market_impact": {
+    "direction": "正面/负面/中性",
+    "sectors": ["所属行业"],
+    "confidence": 0.65,
+    "price_target": "目标价格",
+    "recommendation": "买入/持有/卖出"
+  },
+  "stock_details": {
+    "stock_code": "股票代码 (如: 000001.SZ)",
+    "exchange": "上交所/深交所/创业板/科创板",
+    "market_cap": "市值 (亿元)",
+    "industry": "所属行业",
+    "sector": "所属板块",
+    "listing_date": "上市日期"
+  },
+  "financial_metrics": {
+    "current_price": "当前股价",
+    "pe_ratio": "市盈率",
+    "pb_ratio": "市净率",
+    "roe": "净资产收益率 (%)",
+    "debt_ratio": "资产负债率 (%)",
+    "revenue_growth": "营收增长率 (%)",
+    "profit_margin": "净利润率 (%)"
+  },
+  "technical_analysis": {
+    "trend": "上升/下降/横盘",
+    "support_level": "支撑位",
+    "resistance_level": "阻力位",
+    "volume_trend": "放量/缩量/正常",
+    "rsi": "相对强弱指数",
+    "macd": "MACD指标状态"
+  },
+  "metadata": {
+    "keywords": ["公司关键词", "业务关键词"],
+    "classification": "大盘股/中盘股/小盘股",
+    "data_quality": "high",
+    "verification_status": "verified",
+    "analyst_coverage": "分析师覆盖数量",
+    "institutional_holdings": "机构持股比例 (%)"
+  }
+}

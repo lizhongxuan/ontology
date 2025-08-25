@@ -1,0 +1,30 @@
+{
+  "entity_type": "NewsEvent",
+  "entity_id": "NE_YYYYMMDD_XXX",
+  "title": "新闻事件标题",
+  "description": "事件详细描述，包括背景、影响、相关数据等",
+  "timestamp": "2025-08-25 00:00:00",
+  "source": "财联社/新浪财经/东方财富/其他",
+  "impact_level": 3,
+  "related_entities": ["相关政策ID", "相关股票代码", "相关行业ID"],
+  "market_impact": {
+    "direction": "正面/负面/中性",
+    "sectors": ["科技", "金融", "制造业", "医药", "消费", "房地产", "能源"],
+    "confidence": 0.75,
+    "time_horizon": "短期(1-3天)/中期(1-2周)/长期(1个月+)",
+    "magnitude": "轻微/适中/重大"
+  },
+  "event_details": {
+    "event_type": "政策发布/业绩公告/并购重组/技术突破/监管动态/国际事件",
+    "urgency": "紧急/重要/一般",
+    "geographic_scope": "全国/地区/行业特定",
+    "stakeholders": ["相关利益方"]
+  },
+  "metadata": {
+    "keywords": ["关键词1", "关键词2"],
+    "classification": "宏观经济/行业政策/公司动态/市场情绪",
+    "data_quality": "high",
+    "verification_status": "verified",
+    "analyst_notes": "分析师备注"
+  }
+}

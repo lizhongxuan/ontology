@@ -1,0 +1,39 @@
+{
+  "entity_type": "Policy",
+  "entity_id": "POL_YYYYMMDD_XXX",
+  "title": "政策名称",
+  "description": "政策详细内容、目标、实施细则",
+  "timestamp": "2025-08-25 00:00:00",
+  "source": "中国政府网/证监会/央行/发改委/其他部委",
+  "impact_level": 4,
+  "related_entities": ["相关新闻事件", "影响股票", "相关行业"],
+  "market_impact": {
+    "direction": "正面/负面/中性",
+    "sectors": ["受影响行业列表"],
+    "confidence": 0.85,
+    "implementation_timeline": "立即生效/3个月内/6个月内/1年内",
+    "scope": "全面影响/局部影响"
+  },
+  "policy_details": {
+    "policy_type": "货币政策/财政政策/产业政策/监管政策/国际贸易政策",
+    "issuing_authority": "发布机构",
+    "legal_status": "法律/法规/规章/指导意见/通知",
+    "implementation_date": "2025-08-25",
+    "effective_period": "长期/临时/试行",
+    "target_audience": ["目标对象"]
+  },
+  "economic_indicators": {
+    "expected_gdp_impact": "预期GDP影响 (%)",
+    "inflation_impact": "通胀影响预期",
+    "employment_impact": "就业影响评估",
+    "fiscal_cost": "财政成本估算"
+  },
+  "metadata": {
+    "keywords": ["政策关键词"],
+    "classification": "宏观调控/行业规范/市场准入/税收优惠",
+    "data_quality": "high",
+    "verification_status": "verified",
+    "precedent_policies": ["相关历史政策"],
+    "analyst_interpretation": "政策解读"
+  }
+}

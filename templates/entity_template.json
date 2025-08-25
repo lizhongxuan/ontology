@@ -1,0 +1,21 @@
+{
+  "entity_type": "实体类型 (NewsEvent/Policy/Market/Stock/Industry/Institution/EconomicIndicator)",
+  "entity_id": "唯一标识符 (格式: 类型_时间戳_序号, 如: NE_20250825_001)",
+  "title": "标题/名称",
+  "description": "详细描述",
+  "timestamp": "时间戳 (格式: YYYY-MM-DD HH:MM:SS)",
+  "source": "信息来源 (如: 财联社、新浪财经、东方财富等)",
+  "impact_level": "影响程度 (1-5, 1=微弱影响, 5=重大影响)",
+  "related_entities": ["相关实体ID列表"],
+  "market_impact": {
+    "direction": "正面/负面/中性",
+    "sectors": ["影响行业"],
+    "confidence": "置信度 (0-1, 0=完全不确定, 1=完全确定)"
+  },
+  "metadata": {
+    "keywords": ["关键词"],
+    "classification": "分类标签",
+    "data_quality": "数据质量 (high/medium/low)",
+    "verification_status": "验证状态 (verified/unverified/disputed)"
+  }
+}
